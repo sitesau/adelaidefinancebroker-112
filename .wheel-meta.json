@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1063,
+  "structure": "umbrella",
+  "slug": "adelaidefinancebroker-112",
+  "project": "finance-brokers-adelaide-pros-and-cons-ba3580f96b4820ffad56d509",
+  "parent_t1_ref": "adelaidefinancebroker-155",
+  "node_role": "feeder",
+  "money_target": "adelaidefinancebroker.com.au",
+  "primary_kw": "finance brokers adelaide pros and cons",
+  "intended_url": "https://sitesau.github.io/adelaidefinancebroker-112/",
+  "tier": "T2",
+  "writeback_nonce": "b64b39d9085ccbe8",
+  "links": [
+    {
+      "target_url": "http://finance-brokers-adelaide-common-mistakes-40b767fcb9d0073471dc68.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "the finance brokers adelaide common mistakes overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
